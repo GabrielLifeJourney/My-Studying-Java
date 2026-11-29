@@ -1,6 +1,7 @@
 package dominio;
 
-public class Aluno {
+public class Funcionario {
     public String nome;
+    public double salario;
     public int idade;
 }
