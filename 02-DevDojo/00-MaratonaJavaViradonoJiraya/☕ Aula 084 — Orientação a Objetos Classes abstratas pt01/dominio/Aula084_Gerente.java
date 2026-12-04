@@ -1,6 +1,6 @@
 package dominio;
 
-public class Aula084_Gerente extends Aula084_Funcionario{
+public class Aula084_Gerente extends Aula084_Funcionario {
     public Aula084_Gerente(String nome, double salario) {
         super(nome, salario);
     }
