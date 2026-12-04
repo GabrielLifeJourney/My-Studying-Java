@@ -1,6 +1,6 @@
 package dominio;
 
-public class Aula088_FileLoader implements Aula088_DataLoader,Aula088_DataRemover {
+public class Aula088_FileLoader implements Aula088_DataLoader, Aula088_DataRemover {
     @Override
     public void load() {
         System.out.println("Carregando dados de um arquivo.");
