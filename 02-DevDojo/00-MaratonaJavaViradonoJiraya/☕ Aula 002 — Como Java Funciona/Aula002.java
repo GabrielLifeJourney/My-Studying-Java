@@ -145,8 +145,8 @@ public class Aula002 {
     | JDK | Java Development Kit — Kit de Desenvolvimento Java |
     | JRE | Java Runtime Environment — Ambiente de Execução Java |
     | Bytecode | Código intermediário gerado na compilação |
-    | `.java` | Arquivo de código-fonte Java |
-    | `.class` | Arquivo que contém bytecode |
+    | `.java` | Aula097_Arquivo de código-fonte Java |
+    | `.class` | Aula097_Arquivo que contém bytecode |
     | `javac` | Compilador Java |
 
     **Frase fundamental:** Write Once, Run Anywhere — escreva uma vez, execute em qualquer lugar.
@@ -161,7 +161,7 @@ public class Aula002 {
     Desenvolvedor
          |
          v
-    Arquivo Main.java
+    Aula097_Arquivo Main.java
        Código-fonte
          |
          v
@@ -169,7 +169,7 @@ public class Aula002 {
       Compilador
          |
          v
-    Arquivo Main.class
+    Aula097_Arquivo Main.class
         Bytecode
          |
          v

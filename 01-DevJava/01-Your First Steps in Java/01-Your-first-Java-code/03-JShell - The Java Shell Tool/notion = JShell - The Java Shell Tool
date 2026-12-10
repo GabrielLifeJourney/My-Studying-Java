@@ -58,7 +58,7 @@ anotação do meu notion
 
     ### 5. JShell ou arquivo `.java`?
 
-    | JShell | Arquivo `.java` |
+    | JShell | Aula097_Arquivo `.java` |
     | --- | --- |
     | Ideal para experimentar e aprender. | Ideal para construir um programa organizado e reutilizável. |
     | Executa trechos interativamente. | Reúne o código em arquivos de um programa. |

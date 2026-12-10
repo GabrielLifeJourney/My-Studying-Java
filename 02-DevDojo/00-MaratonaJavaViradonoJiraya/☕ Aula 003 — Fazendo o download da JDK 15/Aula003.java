@@ -139,8 +139,8 @@ public class Aula003 {
     | Alto nível | Linguagem com instruções mais próximas da compreensão humana |
     | Baixo nível | Linguagem mais próxima da máquina e do sistema operacional |
     | Assembly | Exemplo de linguagem de baixo nível citado pelo instrutor |
-    | `.java` | Arquivo que contém o código-fonte Java |
-    | `.class` | Arquivo gerado na compilação, contendo bytecode |
+    | `.java` | Aula097_Arquivo que contém o código-fonte Java |
+    | `.class` | Aula097_Arquivo gerado na compilação, contendo bytecode |
     | Bytecode | Representação intermediária utilizada pela JVM |
     | JVM | Máquina Virtual Java, que executa o bytecode |
     | JDK | Kit de Desenvolvimento Java |

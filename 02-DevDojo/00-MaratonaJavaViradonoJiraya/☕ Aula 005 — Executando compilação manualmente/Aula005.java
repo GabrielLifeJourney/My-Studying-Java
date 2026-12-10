@@ -195,10 +195,10 @@ public class Aula005 {
 
     | Elemento | Função |
     | --- | --- |
-    | `.java` | Arquivo que contém o código-fonte |
+    | `.java` | Aula097_Arquivo que contém o código-fonte |
     | JDK | Kit de desenvolvimento que inclui o compilador Java |
     | `javac` | Compila o arquivo de código-fonte Java |
-    | `.class` | Arquivo gerado pela compilação, contendo bytecode |
+    | `.class` | Aula097_Arquivo gerado pela compilação, contendo bytecode |
     | Bytecode | Código intermediário executado pela JVM |
     | `java` | Comando utilizado para iniciar a execução da classe |
     | JVM | Máquina virtual que executa o bytecode Java |
@@ -209,13 +209,13 @@ public class Aula005 {
     **Fluxo principal da aula:**
 
     ```
-    Arquivo .java
+    Aula097_Arquivo .java
          |
          v
     javac NomeDaClasse.java
          |
          v
-    Arquivo .class (bytecode)
+    Aula097_Arquivo .class (bytecode)
          |
          v
     java NomeDaClasse

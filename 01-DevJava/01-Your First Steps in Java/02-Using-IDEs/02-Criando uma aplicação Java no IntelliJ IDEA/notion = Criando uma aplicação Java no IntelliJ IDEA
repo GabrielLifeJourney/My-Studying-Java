@@ -95,7 +95,7 @@
     | `.idea` | Armazena configurações do projeto no IntelliJ IDEA. |
     | `src/main/java` | Diretório destinado ao código Java da aplicação. |
     | `src/test/java` | Diretório destinado aos testes. |
-    | `pom.xml` | Arquivo de configuração do projeto Maven. |
+    | `pom.xml` | Aula097_Arquivo de configuração do projeto Maven. |
 
     ## 4. Escrever e editar código Java
 
