@@ -1,8 +1,6 @@
 package servico;
 
-import dominio.Aula092_Computador;
 import dominio.Aula092_Produto;
-import dominio.Aula092_Tomate;
 
 public class Aula092_CalculadoraImposto {
 
