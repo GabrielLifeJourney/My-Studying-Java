@@ -143,6 +143,10 @@
       <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/08-Enums" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/09-Quando usar classes aninhadas, classes locais, classes anônimas e expressões lambda" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/03-Utilizando registros para modelar dados imutáveis" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 107 — Classes Utilitárias — Wrappers pt 02" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 108 — Classes Utilitárias — Strings pt 01" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 109 — Classes Utilitárias — Strings pt 02" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 110 — Classes Utilitárias — Strings pt03 Desempenho" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
