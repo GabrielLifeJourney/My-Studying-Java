@@ -133,10 +133,21 @@
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 104 — Exceções pt 10 — Exceção customizada" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 105 — Exceções pt 11 — Exceção e regras de sobrescrita" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 106 — Classes Utilitárias — Wrappers pt 01" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/01-Creating Classes" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/02-Defining Methods" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/03-ProvidingConstructorsforyourClasses_notion" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/04-PassingInformationtoaMethodoraConstructor" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/05-CreatingandUsingObjects" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/06-MoreonClasses" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/07-NestedClasses" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/08-Enums" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/02-Classes and Objects/09-Quando usar classes aninhadas, classes locais, classes anônimas e expressões lambda" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/03-Utilizando registros para modelar dados imutáveis" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 107 — Classes Utilitárias — Wrappers pt 02" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 108 — Classes Utilitárias — Strings pt 01" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 109 — Classes Utilitárias — Strings pt 02" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 110 — Classes Utilitárias — Strings pt03 Desempenho" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 111 — Classes Utilitárias — Strings pt 04 — StringBuilder" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
