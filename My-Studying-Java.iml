@@ -159,6 +159,8 @@
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 120 — Classes Utilitárias LocalTime" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 121 — Classes Utilitárias LocalDateTime" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 122 — Classes Utilitárias Instant" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 123 — Classes Utilitárias Duration" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 124 — Classes Utilitárias Period" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
