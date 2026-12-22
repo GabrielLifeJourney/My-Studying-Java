@@ -19,6 +19,7 @@ public class Aula134_PatternMatcherTest04 {
         // ()
         // |
         // $
+        // .1.3 = 123, 133, 1@3, 1A3
 
         String regex = "0[xX]([0-9a-fA-F])+(\\s|$)";
         String texto2 = "12 0x 0X 0xFFABC 0x109 0x1";
