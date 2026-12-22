@@ -165,6 +165,9 @@
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 126 — Classes Utilitárias TemporalAdjusters" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 127 — Classes Utilitárias TemporalAdjuster" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 128 — Classes Utilitárias ZonedDateTime, ZoneId e OffsetDateTime" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 129 — Classes Utilitárias DateTimeFormatter" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 130 — Classes Utilitárias ResourceBundle" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 131 — Classes Utilitárias Regex pt 01 — Pattern e Matcher" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
