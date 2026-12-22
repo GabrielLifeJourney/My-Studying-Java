@@ -32,7 +32,5 @@ public class Aula133_PatternMatcherTest03 {
         }
         int numeroHex = 0x1;
         System.out.println(numeroHex);
-
-
     }
 }
