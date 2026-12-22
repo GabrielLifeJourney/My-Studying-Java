@@ -12,6 +12,13 @@ public class Aula133_PatternMatcherTest03 {
         // []
       //  String regex = "[a-zA-C]";
     //    String texto = "abaaba";
+        // ? Zero ou uma
+        // * zero ou mais
+        // + uma ou mais
+        // {n,m} de n até m
+        // ()
+        // | o (v|o)
+
         String regex = "0[xX][0-9a-fA-F]";
         String texto2 = "12 0x 0X 0xFFABC 0x109 0x1";
         Pattern pattern = Pattern.compile(regex);
