@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre pattern matching">
-      <change afterPath="$PROJECT_DIR$/01-DevJava/02-Getting to Know the Language/03-Generics, Lambda, and Pattern Matching/04-Refactoring from the Imperative to the Functional Style/dev-java-refactoring-from-imperative-to-functional-style.md" afterDir="false" />
-    </list>
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre annotations" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -315,8 +313,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona 140 — Classes Utilitárias: IO pt 03 — FileReader" />
-    <MESSAGE value=" feat(devdojo): adiciona 141 — Classes Utilitárias: IO pt 04 — BufferedWriter" />
     <MESSAGE value=" feat(devdojo): adiciona 142 — Classes Utilitárias: IO pt 05 — BufferedReader" />
     <MESSAGE value=" feat(devdojo): adiciona 143 — Classes Utilitárias: IO pt 06 — File para diretórios" />
     <MESSAGE value=" feat(devdojo): adiciona 144 — Classes Utilitárias: NIO pt 01 — Path, Paths, Files pt 01" />
@@ -340,7 +336,9 @@
     <MESSAGE value="feat(dev-java): adiciona documentação sobre combinação de expressões lambda" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre comparadores" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre pattern matching" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre pattern matching" />
+    <MESSAGE value="feat(dev-java): adiciona visão geral sobre refatoração funcional" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre annotations" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre annotations" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
