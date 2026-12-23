@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre annotations" />
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre catching and handling exceptions">
+      <change afterPath="$PROJECT_DIR$/01-DevJava/02-Getting to Know the Language/04-Annotations and Exceptions/02-Exceptions/03-Throwing Exceptions/dev-java-throwing-exceptions.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -205,6 +207,8 @@
       <recent name="D:\IntelliJ\My-Studying-Java\02-DevDojo\00-MaratonaJavaViradonoJiraya\☕ Aula 125 — Classes Utilitárias ChronoUnit" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\IntelliJ\My-Studying-Java\01-DevJava\02-Getting to Know the Language\04-Annotations and Exceptions\02-Exceptions" />
+      <recent name="D:\IntelliJ\My-Studying-Java\01-DevJava\02-Getting to Know the Language\04-Annotations and Exceptions\02-Exceptions\00" />
       <recent name="D:\IntelliJ\My-Studying-Java" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
@@ -313,8 +317,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona 142 — Classes Utilitárias: IO pt 05 — BufferedReader" />
-    <MESSAGE value=" feat(devdojo): adiciona 143 — Classes Utilitárias: IO pt 06 — File para diretórios" />
     <MESSAGE value=" feat(devdojo): adiciona 144 — Classes Utilitárias: NIO pt 01 — Path, Paths, Files pt 01" />
     <MESSAGE value=" feat(devdojo): adiciona 145 — Classes Utilitárias: NIO pt 02 — Path, Paths, Files pt 02" />
     <MESSAGE value="feat(dev-java): adiciona aula estudos sobre herança" />
@@ -338,7 +340,9 @@
     <MESSAGE value="feat(dev-java): adiciona documentação sobre pattern matching" />
     <MESSAGE value="feat(dev-java): adiciona visão geral sobre refatoração funcional" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre annotations" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre annotations" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre what is an exception" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre catching and handling exceptions" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre catching and handling exceptions" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
