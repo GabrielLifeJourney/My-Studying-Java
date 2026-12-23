@@ -14,6 +14,5 @@ public class Aula121_LocalDateTimeTest01 {
         LocalDateTime ldt2 = time.atDate(date);
         System.out.println(ldt1);
         System.out.println(ldt2);
-
     }
 }
