@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre interface como tipo" />
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre packages">
+      <change afterPath="$PROJECT_DIR$/01-DevJava/02-Getting to Know the Language/03-Generics, Lambda, and Pattern Matching/01-Generics/01-Introducing Generics/dev-java-introducing-generics.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -313,7 +315,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona 129 — Classes Utilitárias: DateTimeFormatter" />
     <MESSAGE value=" feat(devdojo): adiciona 130 — Classes Utilitárias: ResourceBundle" />
     <MESSAGE value=" feat(devdojo): adiciona 131 — Classes Utilitárias: Regex pt 01 — Pattern e Matcher" />
     <MESSAGE value=" feat(devdojo): adiciona 132 — Classes Utilitárias: Regex pt 02 — Pattern e Matcher — Metacaracteres" />
@@ -338,7 +339,8 @@
     <MESSAGE value="feat(dev-java): adiciona documentação sobre interfaces" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre implementação de interfaces" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre interface como tipo" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre interface como tipo" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre packages" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre packages" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
