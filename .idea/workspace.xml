@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="🎓 feat(devdojo): adiciona 145 — Classes Utilitárias: NIO pt 02 — Path, Paths, Files pt 02" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="feat/02-devdojo" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;GabrielLifeJourney&quot;
+  }
+}</component>
+  <component name="GitHubPullRequestState">{
+  &quot;prStates&quot;: [
+    {
+      &quot;id&quot;: {
+        &quot;id&quot;: &quot;PR_kwDOVucays8AAAABZQ_8GA&quot;,
+        &quot;number&quot;: 24
+      },
+      &quot;lastSeen&quot;: 1797987528740
+    }
+  ]
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/GabrielLifeJourney/My-Studying-Java.git&quot;,
+    &quot;accountId&quot;: &quot;54151631-042b-4db9-baa6-cb5674a2ecd6&quot;
+  },
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
+    },
+    &quot;owner&quot;: &quot;GabrielLifeJourney&quot;,
+    &quot;repository&quot;: &quot;My-Studying-Java&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000002645451" />
+      <entry key="S2" value="1.0316113015549198" />
+      <entry key="S5" value="2.4276042611469073" />
+      <entry key="S10" value="6.4056033772226515" />
+      <entry key="S30" value="15.10583111912592" />
+      <entry key="S60" value="20.450036459214655" />
+      <entry key="M2" value="26.668397829198252" />
+      <entry key="M5" value="41.40702704210548" />
+      <entry key="M10" value="58.587493595442126" />
+      <entry key="M15" value="72.01340229580661" />
+      <entry key="M30" value="110.46043681869702" />
+      <entry key="H1" value="182.83433844027454" />
+      <entry key="H2" value="320.34869438370504" />
+      <entry key="H4" value="550.426820237434" />
+      <entry key="D1" value="1099.5604560535087" />
+      <entry key="W1" value="1269.3412431887502" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.704256313978459E-151" />
+      <entry key="S2" value="2.0318129711738929E-38" />
+      <entry key="S5" value="8.381857633340602E-16" />
+      <entry key="S10" value="2.9811707618802995E-8" />
+      <entry key="S30" value="0.0052013179731880636" />
+      <entry key="S60" value="0.1753214482248841" />
+      <entry key="M2" value="1.4335455170238498" />
+      <entry key="M5" value="6.80127090882453" />
+      <entry key="M10" value="13.072501784858213" />
+      <entry key="M15" value="17.791984722331165" />
+      <entry key="M30" value="31.693093471393404" />
+      <entry key="H1" value="60.80163885861546" />
+      <entry key="H2" value="124.34028793753886" />
+      <entry key="H4" value="245.6266149670278" />
+      <entry key="D1" value="567.1628241794256" />
+      <entry key="W1" value="671.3913396597384" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526379980439373" />
+      <entry key="MS500" value="0.9903428745438708" />
+      <entry key="S2" value="1.0289824158263776" />
+      <entry key="S5" value="2.423000437175036" />
+      <entry key="S10" value="6.398431012351455" />
+      <entry key="S30" value="15.103416874309273" />
+      <entry key="S60" value="20.600591670370413" />
+      <entry key="M2" value="28.030749241993316" />
+      <entry key="M5" value="48.09239857974499" />
+      <entry key="M10" value="71.5540687360738" />
+      <entry key="M15" value="89.71293968898823" />
+      <entry key="M30" value="142.0794441593933" />
+      <entry key="H1" value="243.57357779596998" />
+      <entry key="H2" value="444.6313378031712" />
+      <entry key="H4" value="795.9996936062493" />
+      <entry key="D1" value="1666.7036285276527" />
+      <entry key="W1" value="1940.7292894242776" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NiiqGFZvHuGZDEWQT8sYtlv9dZ" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Aula112_DateTest01.executor": "Run",
+    "Application.Aula113_CalendarTest01.executor": "Run",
+    "Application.Aula115_LocaleTest01.executor": "Run",
+    "Application.Aula116_LocalTest02.executor": "Run",
+    "Application.Aula116_NumberFormartTest01.executor": "Run",
+    "Application.Aula117_NumberFormartTest01.executor": "Run",
+    "Application.Aula117_NumberFormartTest02.executor": "Run",
+    "Application.Aula118_SimpleDateFOrmatTest01.executor": "Run",
+    "Application.Aula119_LocalDateTest01.executor": "Run",
+    "Application.Aula120_LocalTimeTest01.executor": "Run",
+    "Application.Aula121_LocalDateTimeTest01.executor": "Run",
+    "Application.Aula122_InstantTest01.executor": "Run",
+    "Application.Aula123_DurationTest01.executor": "Run",
+    "Application.Aula124_PeriodTest01.executor": "Debug",
+    "Application.Aula125_ChronoUnitTest01.executor": "Run",
+    "Application.Aula125_PeriodTest01.executor": "Run",
+    "Application.Aula126_TemporalAdjustersTest01.executor": "Run",
+    "Application.Aula127_TemporalAdjusterTest01.executor": "Run",
+    "Application.Aula128_ZoneTest01.executor": "Run",
+    "Application.Aula129_DateTimeFormatterTest01.executor": "Run",
+    "Application.Aula130_ResourceBundleTest01.executor": "Run",
+    "Application.Aula132_PatternMatcherTest02.executor": "Run",
+    "Application.Aula133_PatternMatcherTest03.executor": "Run",
+    "Application.Aula134_PatternMatcherTest04.executor": "Run",
+    "Application.Aula135_PatternMatcherTest05.executor": "Run",
+    "Application.Aula137_ScannerTest01.executor": "Run",
+    "Application.Aula137_ScannerTest02.executor": "Run",
+    "Application.Aula138_FileTest01.executor": "Run",
+    "Application.Aula139_FileWriter01.executor": "Run",
+    "Application.Aula140_FileReaderTest01.executor": "Run",
+    "Application.Aula141_BufferedWriterTest01.executor": "Run",
+    "Application.Aula143_FileTest02.executor": "Run",
+    "Application.Aula144_PathTest01.executor": "Run",
+    "Application.Aula145_PathTest02.executor": "Run",
+    "Application.DateFormatTest01.executor": "Run",
+    "Application.PatternMatcherTest01.executor": "Run",
+    "Application.StringPerformaceTest01.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "create.test.in.the.same.root": "true",
+    "git-widget-placeholder": "feat/01-dev-java",
+    "git.auto.fetch.suggestion.counter": "3",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/IntelliJ/My-Studying-Java/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 132 — C",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "to.speed.mode.migration.done": "true",
+    "typescript.add.unambiguous.imports.on.the.fly": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\IntelliJ\My-Studying-Java\02-DevDojo\00-MaratonaJavaViradonoJiraya\☕ Aula 132 — C" />
+      <recent name="D:\IntelliJ\My-Studying-Java\02-DevDojo\00-MaratonaJavaViradonoJiraya\☕ Aula 125 — Classes Utilitárias ChronoUnit" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\IntelliJ\My-Studying-Java" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Aula106_WrapperTest01">
+    <configuration name="Aula0103_TryWithResourcesTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="test.Aula0103_TryWithResourcesTest01" />
+      <module name="My-Studying-Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Aula102_RuntimeExceptionTest04" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Aula102_RuntimeExceptionTest04" />
+      <module name="My-Studying-Java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Aula104_LoginInvalidoExceptionTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="test.Aula104_LoginInvalidoExceptionTest01" />
+      <module name="My-Studying-Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Aula105_SobrescritaComExeptionTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="test.Aula105_SobrescritaComExeptionTest01" />
+      <module name="My-Studying-Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Aula106_WrapperTest01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="test.Aula106_WrapperTest01" />
+      <module name="My-Studying-Java" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="test.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Aula106_WrapperTest01" />
+        <item itemvalue="Application.Aula105_SobrescritaComExeptionTest01" />
+        <item itemvalue="Application.Aula104_LoginInvalidoExceptionTest01" />
+        <item itemvalue="Application.Aula0103_TryWithResourcesTest01" />
+        <item itemvalue="Application.Aula102_RuntimeExceptionTest04" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="" />
+      <created>1797736477743</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797736477743</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value=" feat(devdojo): adiciona&#10; 121 — Classes Utilitárias: LocalDateTime" />
+    <MESSAGE value=" feat(devdojo): adiciona 122 — Classes Utilitárias: Instant" />
+    <MESSAGE value=" feat(devdojo): adiciona 123 — Classes Utilitárias: Duration" />
+    <MESSAGE value=" feat(devdojo): adiciona 124 — Classes Utilitárias: Period" />
+    <MESSAGE value=" feat(devdojo): adiciona 125 — Classes Utilitárias: ChronoUnit" />
+    <MESSAGE value=" feat(devdojo): adiciona 126 — Classes Utilitárias: TemporalAdjusters" />
+    <MESSAGE value=" feat(devdojo): adiciona 127 — Classes Utilitárias: TemporalAdjuster" />
+    <MESSAGE value=" feat(devdojo): adiciona 128 — Classes Utilitárias: ZonedDateTime, ZoneId e OffsetDateTime" />
+    <MESSAGE value=" feat(devdojo): adiciona 129 — Classes Utilitárias: DateTimeFormatter" />
+    <MESSAGE value=" feat(devdojo): adiciona 130 — Classes Utilitárias: ResourceBundle" />
+    <MESSAGE value=" feat(devdojo): adiciona 131 — Classes Utilitárias: Regex pt 01 — Pattern e Matcher" />
+    <MESSAGE value=" feat(devdojo): adiciona 132 — Classes Utilitárias: Regex pt 02 — Pattern e Matcher — Metacaracteres" />
+    <MESSAGE value=" feat(devdojo): adiciona 133 — Classes Utilitárias: Regex pt 03 — Pattern e Matcher — Range" />
+    <MESSAGE value=" feat(devdojo): adiciona 134 — Classes Utilitárias: Regex pt 04 — Pattern e Matcher — Quantificadores pt 01" />
+    <MESSAGE value=" feat(devdojo): adiciona 135 — Classes Utilitárias: Regex pt 05 — Pattern e Matcher — Quantificadores pt 02" />
+    <MESSAGE value=" feat(devdojo): adiciona 136 — Classes Utilitárias: Regex pt 06 — Pattern e Matcher — Anchor" />
+    <MESSAGE value=" feat(devdojo): adiciona 137 — Classes Utilitárias: Scanner — Tokens e Delimitadores" />
+    <MESSAGE value=" feat(devdojo): adiciona 138 — Classes Utilitárias: IO pt 01 — File" />
+    <MESSAGE value=" feat(devdojo): adiciona 139 — Classes Utilitárias: IO pt 02 — FileWriter" />
+    <MESSAGE value=" feat(devdojo): adiciona 140 — Classes Utilitárias: IO pt 03 — FileReader" />
+    <MESSAGE value=" feat(devdojo): adiciona 141 — Classes Utilitárias: IO pt 04 — BufferedWriter" />
+    <MESSAGE value=" feat(devdojo): adiciona 142 — Classes Utilitárias: IO pt 05 — BufferedReader" />
+    <MESSAGE value=" feat(devdojo): adiciona 143 — Classes Utilitárias: IO pt 06 — File para diretórios" />
+    <MESSAGE value=" feat(devdojo): adiciona 144 — Classes Utilitárias: NIO pt 01 — Path, Paths, Files pt 01" />
+    <MESSAGE value=" feat(devdojo): adiciona 145 — Classes Utilitárias: NIO pt 02 — Path, Paths, Files pt 02" />
+    <option name="LAST_COMMIT_MESSAGE" value=" feat(devdojo): adiciona 145 — Classes Utilitárias: NIO pt 02 — Path, Paths, Files pt 02" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
