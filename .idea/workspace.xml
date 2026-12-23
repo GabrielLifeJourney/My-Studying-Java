@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona aula sobre classes abstratas">
-      <change afterPath="$PROJECT_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/05-Interfaces/01-Interfaces/dev-java-interfaces.md" afterDir="false" />
-    </list>
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre interface como tipo" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -134,73 +132,73 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.Aula112_DateTest01.executor": "Run",
-    "Application.Aula113_CalendarTest01.executor": "Run",
-    "Application.Aula115_LocaleTest01.executor": "Run",
-    "Application.Aula116_LocalTest02.executor": "Run",
-    "Application.Aula116_NumberFormartTest01.executor": "Run",
-    "Application.Aula117_NumberFormartTest01.executor": "Run",
-    "Application.Aula117_NumberFormartTest02.executor": "Run",
-    "Application.Aula118_SimpleDateFOrmatTest01.executor": "Run",
-    "Application.Aula119_LocalDateTest01.executor": "Run",
-    "Application.Aula120_LocalTimeTest01.executor": "Run",
-    "Application.Aula121_LocalDateTimeTest01.executor": "Run",
-    "Application.Aula122_InstantTest01.executor": "Run",
-    "Application.Aula123_DurationTest01.executor": "Run",
-    "Application.Aula124_PeriodTest01.executor": "Debug",
-    "Application.Aula125_ChronoUnitTest01.executor": "Run",
-    "Application.Aula125_PeriodTest01.executor": "Run",
-    "Application.Aula126_TemporalAdjustersTest01.executor": "Run",
-    "Application.Aula127_TemporalAdjusterTest01.executor": "Run",
-    "Application.Aula128_ZoneTest01.executor": "Run",
-    "Application.Aula129_DateTimeFormatterTest01.executor": "Run",
-    "Application.Aula130_ResourceBundleTest01.executor": "Run",
-    "Application.Aula132_PatternMatcherTest02.executor": "Run",
-    "Application.Aula133_PatternMatcherTest03.executor": "Run",
-    "Application.Aula134_PatternMatcherTest04.executor": "Run",
-    "Application.Aula135_PatternMatcherTest05.executor": "Run",
-    "Application.Aula137_ScannerTest01.executor": "Run",
-    "Application.Aula137_ScannerTest02.executor": "Run",
-    "Application.Aula138_FileTest01.executor": "Run",
-    "Application.Aula139_FileWriter01.executor": "Run",
-    "Application.Aula140_FileReaderTest01.executor": "Run",
-    "Application.Aula141_BufferedWriterTest01.executor": "Run",
-    "Application.Aula143_FileTest02.executor": "Run",
-    "Application.Aula144_PathTest01.executor": "Run",
-    "Application.Aula145_PathTest02.executor": "Run",
-    "Application.DateFormatTest01.executor": "Run",
-    "Application.PatternMatcherTest01.executor": "Run",
-    "Application.StringPerformaceTest01.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SONARLINT_PRECOMMIT_ANALYSIS": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "create.test.in.the.same.root": "true",
-    "git-widget-placeholder": "feat/01-dev-java",
-    "git.auto.fetch.suggestion.counter": "3",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/IntelliJ/My-Studying-Java/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 132 — C",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
-    "to.speed.mode.migration.done": "true",
-    "typescript.add.unambiguous.imports.on.the.fly": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Aula112_DateTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula113_CalendarTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula115_LocaleTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula116_LocalTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula116_NumberFormartTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula117_NumberFormartTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula117_NumberFormartTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula118_SimpleDateFOrmatTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula119_LocalDateTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula120_LocalTimeTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula121_LocalDateTimeTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula122_InstantTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula123_DurationTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula124_PeriodTest01.executor&quot;: &quot;Debug&quot;,
+    &quot;Application.Aula125_ChronoUnitTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula125_PeriodTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula126_TemporalAdjustersTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula127_TemporalAdjusterTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula128_ZoneTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula129_DateTimeFormatterTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula130_ResourceBundleTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula132_PatternMatcherTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula133_PatternMatcherTest03.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula134_PatternMatcherTest04.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula135_PatternMatcherTest05.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula137_ScannerTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula137_ScannerTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula138_FileTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula139_FileWriter01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula140_FileReaderTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula141_BufferedWriterTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula143_FileTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula144_PathTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Aula145_PathTest02.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DateFormatTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PatternMatcherTest01.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StringPerformaceTest01.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SONARLINT_PRECOMMIT_ANALYSIS&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;create.test.in.the.same.root&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feat/01-dev-java&quot;,
+    &quot;git.auto.fetch.suggestion.counter&quot;: &quot;3&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/IntelliJ/My-Studying-Java/02-DevDojo/00-MaratonaJavaViradonoJiraya/☕ Aula 132 — C&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;typescript.add.unambiguous.imports.on.the.fly&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\IntelliJ\My-Studying-Java\02-DevDojo\00-MaratonaJavaViradonoJiraya\☕ Aula 132 — C" />
@@ -315,9 +313,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona 126 — Classes Utilitárias: TemporalAdjusters" />
-    <MESSAGE value=" feat(devdojo): adiciona 127 — Classes Utilitárias: TemporalAdjuster" />
-    <MESSAGE value=" feat(devdojo): adiciona 128 — Classes Utilitárias: ZonedDateTime, ZoneId e OffsetDateTime" />
     <MESSAGE value=" feat(devdojo): adiciona 129 — Classes Utilitárias: DateTimeFormatter" />
     <MESSAGE value=" feat(devdojo): adiciona 130 — Classes Utilitárias: ResourceBundle" />
     <MESSAGE value=" feat(devdojo): adiciona 131 — Classes Utilitárias: Regex pt 01 — Pattern e Matcher" />
@@ -340,7 +335,10 @@
     <MESSAGE value="feat(dev-java): adiciona aula sobre Object como Superclasse" />
     <MESSAGE value="feat(dev-java): adiciona aula sobre polimorfismo" />
     <MESSAGE value="feat(dev-java): adiciona aula sobre classes abstratas" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona aula sobre classes abstratas" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre interfaces" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre implementação de interfaces" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre interface como tipo" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre interface como tipo" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
