@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre wildcards" />
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre apagamento de tipos">
+      <change afterPath="$PROJECT_DIR$/01-DevJava/02-Getting to Know the Language/03-Generics, Lambda, and Pattern Matching/02-Lambda Expressions/01-Writing Your First Lambda Expression/dev-java-writing-your-first-lambda-expression.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -313,7 +315,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona 133 — Classes Utilitárias: Regex pt 03 — Pattern e Matcher — Range" />
     <MESSAGE value=" feat(devdojo): adiciona 134 — Classes Utilitárias: Regex pt 04 — Pattern e Matcher — Quantificadores pt 01" />
     <MESSAGE value=" feat(devdojo): adiciona 135 — Classes Utilitárias: Regex pt 05 — Pattern e Matcher — Quantificadores pt 02" />
     <MESSAGE value=" feat(devdojo): adiciona 136 — Classes Utilitárias: Regex pt 06 — Pattern e Matcher — Anchor" />
@@ -338,7 +339,8 @@
     <MESSAGE value="feat(dev-java): adiciona documentação sobre generics" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre inferência de tipos" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre wildcards" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre wildcards" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre apagamento de tipos" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre apagamento de tipos" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
