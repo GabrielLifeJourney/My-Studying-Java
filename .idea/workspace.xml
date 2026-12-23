@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona aula sobre polimorfismo" />
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona aula sobre classes abstratas">
+      <change afterPath="$PROJECT_DIR$/01-DevJava/02-Getting to Know the Language/02-Object Oriented Programming/05-Interfaces/01-Interfaces/dev-java-interfaces.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -313,7 +315,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona 125 — Classes Utilitárias: ChronoUnit" />
     <MESSAGE value=" feat(devdojo): adiciona 126 — Classes Utilitárias: TemporalAdjusters" />
     <MESSAGE value=" feat(devdojo): adiciona 127 — Classes Utilitárias: TemporalAdjuster" />
     <MESSAGE value=" feat(devdojo): adiciona 128 — Classes Utilitárias: ZonedDateTime, ZoneId e OffsetDateTime" />
@@ -338,7 +339,8 @@
     <MESSAGE value="feat(dev-java): adiciona aula feat(dev-java): adiciona aula sobre overriding e hiding de métodos" />
     <MESSAGE value="feat(dev-java): adiciona aula sobre Object como Superclasse" />
     <MESSAGE value="feat(dev-java): adiciona aula sobre polimorfismo" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona aula sobre polimorfismo" />
+    <MESSAGE value="feat(dev-java): adiciona aula sobre classes abstratas" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona aula sobre classes abstratas" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
