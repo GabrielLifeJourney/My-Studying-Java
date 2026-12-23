@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="🎓 feat(devdojo): adiciona 145 — Classes Utilitárias: NIO pt 02 — Path, Paths, Files pt 02" />
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona aula feat(dev-java): adiciona aula sobre overriding e hiding de métodos" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -313,8 +313,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona&#10; 121 — Classes Utilitárias: LocalDateTime" />
-    <MESSAGE value=" feat(devdojo): adiciona 122 — Classes Utilitárias: Instant" />
     <MESSAGE value=" feat(devdojo): adiciona 123 — Classes Utilitárias: Duration" />
     <MESSAGE value=" feat(devdojo): adiciona 124 — Classes Utilitárias: Period" />
     <MESSAGE value=" feat(devdojo): adiciona 125 — Classes Utilitárias: ChronoUnit" />
@@ -338,7 +336,9 @@
     <MESSAGE value=" feat(devdojo): adiciona 143 — Classes Utilitárias: IO pt 06 — File para diretórios" />
     <MESSAGE value=" feat(devdojo): adiciona 144 — Classes Utilitárias: NIO pt 01 — Path, Paths, Files pt 01" />
     <MESSAGE value=" feat(devdojo): adiciona 145 — Classes Utilitárias: NIO pt 02 — Path, Paths, Files pt 02" />
-    <option name="LAST_COMMIT_MESSAGE" value=" feat(devdojo): adiciona 145 — Classes Utilitárias: NIO pt 02 — Path, Paths, Files pt 02" />
+    <MESSAGE value="feat(dev-java): adiciona aula estudos sobre herança" />
+    <MESSAGE value="feat(dev-java): adiciona aula feat(dev-java): adiciona aula sobre overriding e hiding de métodos" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona aula feat(dev-java): adiciona aula sobre overriding e hiding de métodos" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
