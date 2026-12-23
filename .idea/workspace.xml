@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre referências de métodos" />
+    <list default="true" id="92bca5ed-2463-4aee-a927-12660ee25b0d" name="Changes" comment="feat(dev-java): adiciona documentação sobre pattern matching">
+      <change afterPath="$PROJECT_DIR$/01-DevJava/02-Getting to Know the Language/03-Generics, Lambda, and Pattern Matching/04-Refactoring from the Imperative to the Functional Style/dev-java-refactoring-from-imperative-to-functional-style.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -313,9 +315,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value=" feat(devdojo): adiciona 137 — Classes Utilitárias: Scanner — Tokens e Delimitadores" />
-    <MESSAGE value=" feat(devdojo): adiciona 138 — Classes Utilitárias: IO pt 01 — File" />
-    <MESSAGE value=" feat(devdojo): adiciona 139 — Classes Utilitárias: IO pt 02 — FileWriter" />
     <MESSAGE value=" feat(devdojo): adiciona 140 — Classes Utilitárias: IO pt 03 — FileReader" />
     <MESSAGE value=" feat(devdojo): adiciona 141 — Classes Utilitárias: IO pt 04 — BufferedWriter" />
     <MESSAGE value=" feat(devdojo): adiciona 142 — Classes Utilitárias: IO pt 05 — BufferedReader" />
@@ -338,7 +337,10 @@
     <MESSAGE value="feat(dev-java): adiciona documentação sobre primeira expressão lambda" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre uso de expressões lambda em aplicações" />
     <MESSAGE value="feat(dev-java): adiciona documentação sobre referências de métodos" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre referências de métodos" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre combinação de expressões lambda" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre comparadores" />
+    <MESSAGE value="feat(dev-java): adiciona documentação sobre pattern matching" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(dev-java): adiciona documentação sobre pattern matching" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
