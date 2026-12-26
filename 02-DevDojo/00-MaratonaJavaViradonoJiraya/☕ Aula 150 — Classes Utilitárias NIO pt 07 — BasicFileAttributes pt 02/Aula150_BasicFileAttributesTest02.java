@@ -6,7 +6,7 @@ import java.nio.file.attribute.BasicFileAttributeView;
 import java.nio.file.attribute.BasicFileAttributes;
 import java.nio.file.attribute.FileTime;
 
-public class BasicFileAttributesTest02 {
+public class Aula150_BasicFileAttributesTest02 {
     public static void main(String[] args) throws IOException {
         Path path = Paths.get("pasta2/new.txt");
         BasicFileAttributes basicFileAttributes = Files.readAttributes(path, BasicFileAttributes.class);
