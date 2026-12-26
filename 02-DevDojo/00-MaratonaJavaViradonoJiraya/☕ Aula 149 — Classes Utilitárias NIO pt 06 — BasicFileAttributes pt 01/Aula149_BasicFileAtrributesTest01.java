@@ -6,9 +6,10 @@ import java.nio.file.Paths;
 import java.nio.file.attribute.FileTime;
 import java.time.LocalDateTime;
 import java.time.ZoneOffset;
+
 public class Aula149_BasicFileAtrributesTest01 {
-    public static void main(String[] args) {
-        //BasicFileAttributes, DosFileAttributes, PosixFileAttributes
+    public static void main(String[] args) throws IOException {
+//BasicFileAttributes, DosFileAttributes, PosixFileAttributes
         LocalDateTime date = LocalDateTime.now().minusDays(10);
         File file = new File("pasta2/novo.txt");
         boolean isCreated = file.createNewFile();
