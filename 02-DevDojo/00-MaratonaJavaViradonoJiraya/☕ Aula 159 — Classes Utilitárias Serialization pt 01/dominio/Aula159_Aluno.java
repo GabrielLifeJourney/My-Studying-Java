@@ -1,31 +1,21 @@
 package dominio;
 
-public class Aula159_Aluno {
-    private long id;
-    private String nome;
-    private String password;
+import java.io.Serial;
+import java.io.Serializable;
+import java.util.Objects;
 
-    public Aula159_Aluno(long id, String nome, String password) {
+public class Aula159_Aluno implements Serializable {
+    @Serial
+    private static final long serialVersionUID = 1L;
+
+    private Long id;
+    private String nome;
+    private transient String password;
+
+    public Aula159_Aluno(Long id, String nome, String password) {
         this.id = id;
         this.nome = nome;
         this.password = password;
-    }
-
-    @Override
-    public String toString() {
-        return "Aula159_Aluno{" +
-                "id=" + id +
-                ", nome='" + nome + '\'' +
-                ", password='" + password + '\'' +
-                '}';
-    }
-
-    public long getId() {
-        return id;
-    }
-
-    public void setId(long id) {
-        this.id = id;
     }
 
     public String getNome() {
@@ -36,11 +26,25 @@ public class Aula159_Aluno {
         this.nome = nome;
     }
 
-    public String getPassword() {
-        return password;
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+        Aula159_Aluno that = (Aula159_Aluno) o;
+        return Objects.equals(id, that.id);
     }
 
-    public void setPassword(String password) {
-        this.password = password;
+    @Override
+    public int hashCode() {
+        return Objects.hashCode(id);
+    }
+
+    @Override
+    public String toString() {
+        return "Aula159_Aluno{" +
+                "id=" + id +
+                ", nome='" + nome + '\'' +
+                ", password='" + password + '\'' +
+                '}';
     }
 }
