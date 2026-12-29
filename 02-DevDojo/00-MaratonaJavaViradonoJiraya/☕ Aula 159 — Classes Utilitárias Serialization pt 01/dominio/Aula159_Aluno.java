@@ -1,21 +1,23 @@
 package dominio;
 
-import java.io.Serial;
 import java.io.Serializable;
 import java.util.Objects;
 
 public class Aula159_Aluno implements Serializable {
-    @Serial
     private static final long serialVersionUID = 1L;
 
-    private Long id;
+    private final Long id;
     private String nome;
-    private transient String password;
+    private final transient String password;
 
     public Aula159_Aluno(Long id, String nome, String password) {
         this.id = id;
         this.nome = nome;
         this.password = password;
+    }
+
+    public Long getId() {
+        return id;
     }
 
     public String getNome() {
@@ -24,6 +26,10 @@ public class Aula159_Aluno implements Serializable {
 
     public void setNome(String nome) {
         this.nome = nome;
+    }
+
+    public String getPassword() {
+        return password;
     }
 
     @Override
