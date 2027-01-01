@@ -3,11 +3,12 @@ package test;
 import dominio.Aula174_Manga;
 
 import java.util.ArrayList;
+import java.util.LinkedList;
 import java.util.List;
 
 public class Aula174_IteratorTest01 {
     public static void main(String[] args) {
-        List<Aula174_Manga> mangas = new ArrayList<>(6);
+        List<Aula174_Manga> mangas = new LinkedList<>();
         mangas.add(new Aula174_Manga(5L, "Hellsing Ultimate", 19.9, 0));
         mangas.add(new Aula174_Manga(1L, "Berserk", 9.5, 5));
         mangas.add(new Aula174_Manga(4L, "Pokemon", 3.2, 0));
