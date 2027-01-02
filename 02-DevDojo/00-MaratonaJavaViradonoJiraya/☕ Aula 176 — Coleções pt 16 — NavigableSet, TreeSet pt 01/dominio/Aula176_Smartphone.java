@@ -1,7 +1,5 @@
 package dominio;
 
-import java.util.Objects;
-
 public class Aula176_Smartphone {
     private String serialNumber;
     private String marca;

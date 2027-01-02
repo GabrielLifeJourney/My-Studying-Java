@@ -1,6 +1,5 @@
 package test;
 
-import dominio.Aula175_Manga;
 import dominio.Aula176_Manga;
 import dominio.Aula176_Smartphone;
 
@@ -14,7 +13,7 @@ class SmartphoneMarcaComparator implements Comparator<Aula176_Smartphone> {
     }
 }
 
-public class NavigableSetTest01 {
+public class Aula176_NavigableSetTest01 {
     public static void main(String[] args) {
         NavigableSet<Aula176_Smartphone> set = new TreeSet<>(new SmartphoneMarcaComparator());
         Aula176_Smartphone smartphone = new Aula176_Smartphone("123", "Nokia");
@@ -26,7 +25,7 @@ public class NavigableSetTest01 {
         mangas.add(new Aula176_Manga(4L, "Pokemon", 3.2, 0));
         mangas.add(new Aula176_Manga(3L, "Attack on titan", 11.20, 2));
         mangas.add(new Aula176_Manga(2L, "Dragon boll Z", 2.99, 0));
-        mangas.add(new Aula176_Manga(10L, "Aaragon", 2.99, 0));
+        mangas.add(new Aula176_Manga(10L, "Aaragon", 10.0, 0));
 
         for (Aula176_Manga manga : mangas) {
             System.out.println(manga);
